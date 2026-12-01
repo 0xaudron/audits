@@ -49,8 +49,11 @@
 | Ostium | Pashov Audit Group| Private |
 | Algoxen |Hackenproof| [Report](https://algoxen.com/assets/Algoxen%20Final%20Report-DORqZHix.pdf)|
 |AitoNFT|Hackenproof|[Report](https://github.com/ChainAI-Networks-GmbH/aitonft-contracts/blob/main/security-audits/01-aitonft-hackenproof-final-audit-report-2026-06-29.pdf)|
+|1inch Web|Bailsec|Private|
 |Dualguard|Valkyri Security|Private|
-|Utexo|Valkyri Security|Private|
+|Utexo(Smart Contracts)|Valkyri Security|[Report](https://github.com/ValkyriSecurity/audit-reports/blob/main/reports/valkyri-utexo-bridge-contracts.pdf)|
+|Utexo(TEE)|Valkyri Security|Private|
+|Slotshark|Pashov Audit Group|[Report](https://github.com/pashov/audits/blob/master/team/pdf/SlotShark-security-review_2026-11-16.pdf)|
 
 
 ## CVE Researcher at Wordfence, Patchstack:
