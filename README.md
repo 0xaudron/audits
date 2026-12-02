@@ -33,30 +33,30 @@
 - Valkyri Security: https://valkyrisec.com
 
 
-| Protocol | Firm | Type |
-|----------|---|--------- |
-|Synthetix Auto-compound |Guardian Audits| Private|
-| Tradfi  | Cyfrin | Private | 
-| Aztec | Cyfrin| Private |
-| Uranium Digital| Immunefi / AdevarLabs| Private |
-| Alvara| AdevarLabs| Private|
-| Avon | Valkyri Security | Private |
-| Metamask|Cyfrin|[Report](https://github.com/Cyfrin/cyfrin-audit-reports/blob/main/reports/2026-03-05-cyfrin-metamask-connect-v2.0.pdf)|
-| Polygun | Pashov Audit Group | [Report](https://github.com/pashov/audits/blob/master/team/pdf/Polygun-security-review_2026-02-17.pdf) |
-| Ostium | Pashov Audit Group | Private |
-| Polygun | Pashov Audit Group| [Report](https://github.com/pashov/audits/blob/master/team/pdf/Polygun-security-review_2026-03-25.pdf) |
-| Polygun | Pashov Audit Group| [Report](https://github.com/pashov/audits/blob/master/team/pdf/Polygun-security-review_2026-04-16.pdf) |
-| Ostium | Pashov Audit Group| Private |
-| Algoxen |Hackenproof| [Report](https://algoxen.com/assets/Algoxen%20Final%20Report-DORqZHix.pdf)|
-|AitoNFT|Hackenproof|[Report](https://github.com/ChainAI-Networks-GmbH/aitonft-contracts/blob/main/security-audits/01-aitonft-hackenproof-final-audit-report-2026-06-29.pdf)|
-|1inch Web|Bailsec|Private|
-|Dualguard|Valkyri Security|Private|
-|HSuite Pentest|Hackenproof|Private|
-|Utexo(Smart Contracts)|Valkyri Security|[Report](https://github.com/ValkyriSecurity/audit-reports/blob/main/reports/valkyri-utexo-bridge-contracts.pdf)|
-|Utexo(TEE)|Valkyri Security|Private|
-|Slotshark|Pashov Audit Group|[Report](https://github.com/pashov/audits/blob/master/team/pdf/SlotShark-security-review_2026-11-16.pdf)|
-|Decentria|Pashov Audit Group|Private|
-|Midnight|Hackenproof|Private|
+| Protocol | Firm | Type |Report|
+|----------|---|--------- |--------- |
+|Synthetix Auto-compound |Guardian Audits| Off-chain infra |Private|
+| Tradfi  | Cyfrin |  | Private | 
+| Aztec | Cyfrin| Node, Sequencer |Private |
+| Uranium Digital| Immunefi / AdevarLabs| Web2 (greybox), Solana | Private |
+| Alvara| AdevarLabs| Web2 (greybox) |Private|
+| Avon | Valkyri Security |EVM| Private |
+| Metamask|Cyfrin| Web2 |[Report](https://github.com/Cyfrin/cyfrin-audit-reports/blob/main/reports/2026-03-05-cyfrin-metamask-connect-v2.0.pdf)|
+| Polygun | Pashov Audit Group | Web2, Trading Bot | [Report](https://github.com/pashov/audits/blob/master/team/pdf/Polygun-security-review_2026-02-17.pdf) |
+| Ostium | Pashov Audit Group | Infra|Private |
+| Polygun | Pashov Audit Group| Web2, TG Bot |[Report](https://github.com/pashov/audits/blob/master/team/pdf/Polygun-security-review_2026-03-25.pdf) |
+| Polygun | Pashov Audit Group| Web2 (blackbox)|[Report](https://github.com/pashov/audits/blob/master/team/pdf/Polygun-security-review_2026-04-16.pdf) |
+| Ostium | Pashov Audit Group| Infra scripts|Private |
+| Algoxen |Hackenproof| EVM, Solidity |[Report](https://algoxen.com/assets/Algoxen%20Final%20Report-DORqZHix.pdf)|
+|AitoNFT|Hackenproof| EVM, Solidity |[Report](https://github.com/ChainAI-Networks-GmbH/aitonft-contracts/blob/main/security-audits/01-aitonft-hackenproof-final-audit-report-2026-06-29.pdf)|
+|1inch Web|Bailsec|Web2|Private|
+|Dualguard|Valkyri Security|Web2 (greybox)|Private|
+|HSuite Pentest|Hackenproof|Web2 (greybox)|Private|
+|Utexo(Smart Contracts)|Valkyri Security|EVM, Cross chain infra|[Report](https://github.com/ValkyriSecurity/audit-reports/blob/main/reports/valkyri-utexo-bridge-contracts.pdf)|
+|Utexo(TEE)|Valkyri Security|TEE, Infra|Private|
+|Slotshark|Pashov Audit Group|Web2, Trading bot|[Report](https://github.com/pashov/audits/blob/master/team/pdf/SlotShark-security-review_2026-11-16.pdf)|
+|Decentria|Pashov Audit Group|Solidity|Private|
+|Midnight|Hackenproof|ZK|Private|
 
 ## CVE Researcher at Wordfence, Patchstack:
 - [**CVE-2023-6747**](https://www.wordfence.com/threat-intel/vulnerabilities/detail/foogallery-premium-233-authenticated-contributor-stored-cross-site-scripting) : FooGallery plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the custom attributes in all versions up to, and including, 2.3.3 due to insufficient input sanitization and output escaping. 
