@@ -51,7 +51,7 @@
 |AitoNFT|Hackenproof| EVM, Solidity |[Report](https://github.com/ChainAI-Networks-GmbH/aitonft-contracts/blob/main/security-audits/01-aitonft-hackenproof-final-audit-report-2026-06-29.pdf)|
 |1inch Web|Bailsec|Web2|Private|
 |Dualguard|Valkyri Security|Web2 (greybox)|Private|
-|HSuite Pentest|Hackenproof|Web2 (greybox)|Private|
+|HSuite Pentest|Hackenproof|Web2 (greybox)|[Report](https://hackenproof.com/audit-portfolios-api/6b001d4140041c001de01c86/export)|
 |Utexo(Smart Contracts)|Valkyri Security|EVM, Cross chain infra|[Report](https://github.com/ValkyriSecurity/audit-reports/blob/main/reports/valkyri-utexo-bridge-contracts.pdf)|
 |Utexo(TEE)|Valkyri Security|TEE, Infra|Private|
 |Slotshark|Pashov Audit Group|Web2, Trading bot|[Report](https://github.com/pashov/audits/blob/master/team/pdf/SlotShark-security-review_2026-11-16.pdf)|
