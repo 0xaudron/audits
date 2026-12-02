@@ -36,7 +36,7 @@
 | Protocol | Firm | Type |Report|
 |----------|---|--------- |--------- |
 |Synthetix Auto-compound |Guardian Audits| Off-chain infra |Private|
-| Tradfi  | Cyfrin |  | Private | 
+| Tradfi  | Cyfrin | Infra | Private | 
 | Aztec | Cyfrin| Node, Sequencer |Private |
 | Uranium Digital| Immunefi / AdevarLabs| Web2 (greybox), Solana | Private |
 | Alvara| AdevarLabs| Web2 (greybox) |Private|
